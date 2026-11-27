@@ -1,6 +1,5 @@
 <h1 align="center">Hi, I'm Rizwana Shafi 👋</h1>
 <h3 align="center">AI Engineer building LLM-powered apps, Python and Generative AI, and AI automation.</h3>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rizwanashafi" alt="rizwanashafi" /></a> </p>
 I enjoy building practical applications that solve real-world problems using AI and Python.
 
 I have hands-on experience working with Large Language Models (LLMs), AI-powered applications, backend development, and automation workflows. I also have experience with Docker, CI/CD, and cloud deployment.
