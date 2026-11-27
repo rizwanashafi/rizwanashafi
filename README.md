@@ -1,94 +1,103 @@
 <h1 align="center">Hi, I'm Rizwana Shafi 👋</h1>
-<h3 align="center">AI Engineer building LLM-powered apps, Python and Generative AI, and AI automation.</h3>
-I enjoy building practical applications that solve real-world problems using AI and Python.
 
-I have hands-on experience working with Large Language Models (LLMs), AI-powered applications, backend development, and automation workflows. I also have experience with Docker, CI/CD, and cloud deployment.
+<h3 align="center">AI Engineer building LLM-powered apps, Python backends and AI automation</h3>
 
-I'm always curious about how technology can make everyday tasks easier, smarter, and more efficient.
-💻 What I work on
-
- **- Generative AI:** LLM integrations, Gemini API, and RAG fundamentals
- 
- **- AI Applications:** AI automation, OCR, and AI-powered insights
- 
- **- Backend Development:** Python, FastAPI, and REST APIs
- 
- **- Cloud & Deployment:** Docker, Google Cloud Run, and GitHub Actions
- 
- **- Currently Exploring:** AI Agents, MCP, n8n, and advanced RAG workflows
-
-## 🚀 Projects
-Here are a few projects and experiments from my learning and development journey.
-
-### 1. House Price Prediction
-
-A machine learning application that predicts house prices using a trained Linear Regression model and a simple Flask web interface.
-
-**Tech:** Python, Scikit-learn, Flask, NumPy
-
-🔗 **View Project:** [House Price Prediction](https://github.com/rizwanashafi/house_price)
-
-### 2. Urdu Voice Assistant Chatbot
-
-A voice-based chatbot that allows users to interact in Urdu. It converts speech into text, generates responses using Google Gemini, and converts the responses into audio.
-
-**Tech:** Python, Streamlit, LangChain, Google Gemini, Google Text-to-Speech
-
-🔗 **View Project:** [Audio Urdu Chatbot](https://github.com/rizwanashafi/NLP/tree/main)
-
-### 3. Budgetly – AI-Powered Expense Management
-
-An AI-powered application that uses OCR to extract information from receipts and provides intelligent financial insights. It also includes AI-driven notifications to help users understand and manage their expenses.
-
-**Tech:** Python, FAST API, OCR, LLM APIs, AI Automation
-
-🔗 **View Project:** [Budgetly](https://github.com/rizwanashafi/Budgetly)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rizwana-shafi-067304230/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rizwanashafi744@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
 
-## 💡 What I'm Exploring
+I enjoy building practical applications that solve real-world problems using AI and Python. My work covers Large Language Models, AI-powered apps, backend development and automation workflows, along with Docker, CI/CD and cloud deployment.
 
-I'm always curious about what can be built next. Some areas I'm currently exploring include:
+I'm curious about how technology can make everyday tasks easier, smarter and more efficient.
 
-- AI Agents and agentic workflows
+## 💻 What I Work On
 
-- Model Context Protocol (MCP)
+| | Area | Focus |
+|---|---|---|
+| 🧠 | **Generative AI** | LLM integrations, Gemini API, RAG fundamentals |
+| 🤖 | **AI Applications** | AI automation, OCR, AI-powered insights |
+| ⚙️ | **Backend** | Python, FastAPI, REST APIs |
+| ☁️ | **Cloud & Deployment** | Docker, Google Cloud Run, GitHub Actions |
+| 🔭 | **Exploring** | AI agents, MCP, n8n, advanced RAG |
 
-- Advanced RAG applications
+## 🛠️ Tech Stack
 
-- AI-powered educational tools
+**Languages & Frameworks**
 
-One idea I'm exploring is a Mathematics Paper Generator that could help teachers extract existing questions and generate new questions from textbook material.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-## 🌱 A Little About My Approach
+**LLMs & AI**
 
-I believe good engineering starts with asking the right questions.
-I enjoy learning by building, experimenting with new tools, understanding how things work, and improving solutions step by step.
-I'm not someone who claims to know everything. I'm someone who enjoys solving problems, learning continuously, and taking on new challenges.
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-I'm open to connecting with people working on AI, Generative AI, automation, and Python development. I'm also interested in opportunities where I can contribute, learn, and build meaningful products.
+**Cloud & DevOps**
 
-<h3 align="left">🤝 Let's Connect:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/rizwana-shafi-067304230/" target="_blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-</a>
-<a href="mailto:rizwanashafi744@gmail.com">
-  <img align="center" src="https://img.icons8.com/ios-glyphs/30/new-post.png" alt="Email" height="30" width="40" />
-</a>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<h3 align="left">🛠️Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-  <a href="https://fastapi.tiangolo.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/> </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> </a>
-  <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="google cloud" width="40" height="40"/> </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/> </a>
+**Tools**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+## 🚀 Projects
+
+### 🎙️ Urdu Voice Assistant Chatbot
+A voice chatbot for Urdu speakers. It turns speech into text, generates a reply with Google Gemini, and speaks the reply back as audio.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+
+🔗 [View project](https://github.com/rizwanashafi/NLP/tree/main)
+
+### 🏠 House Price Prediction
+A machine learning app that predicts house prices with a trained Linear Regression model and a simple Flask web interface.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+🔗 [View project](https://github.com/rizwanashafi/house_price)
+
+### 💰 Budgetly: AI-Powered Expense Management
+An AI budgeting app that reads receipts with OCR, categorizes spending with an LLM and gives personalized financial insights. The app is no longer live, and the code is in a private repository.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-555555?style=flat-square)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs-8E75B2?style=flat-square)
+
+## 🔭 What I'm Exploring
+
+- 🤖 AI agents and agentic workflows
+- 🔗 Model Context Protocol (MCP)
+- 📚 Advanced RAG applications
+- 🎓 AI-powered educational tools
+
+## 🌱 My Approach
+
+I believe good engineering starts with asking the right questions. I learn by building, trying new tools, understanding how things work and improving solutions step by step.
+
+I'm open to connecting with people working on AI, Generative AI, automation and Python development, and I'm interested in opportunities where I can contribute, learn and build meaningful products.
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rizwana-shafi-067304230/"><img src="https://img.shields.io/badge/Let's%20connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rizwanashafi744@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
-
- 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rizwanashafi&show_icons=true&locale=en&layout=compact" alt="rizwanashafi" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rizwanashafi&show_icons=true&locale=en" alt="rizwanashafi" /></p>
-
